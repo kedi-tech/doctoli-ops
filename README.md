@@ -5,7 +5,7 @@ Web console (Next.js).
 | | |
 |---|---|
 | Open | `http://SERVER_IP:3002` |
-| Backend | `http://SERVER_IP:3000` (repo `doctoli-backend`) |
+| Backend | `https://doctoli.kedi-tech.com` (repo `doctoli-backend`) |
 | Deploy | every push to `main` (Actions › Deploy) |
 
 Secrets used (organisation): `SERVER_IP`, `SERVER_USER`, `SERVER_SSH_KEY`.
