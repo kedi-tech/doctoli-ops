@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_API_URL: ${API_URL:?API_URL is not set}
+    restart: unless-stopped
+    ports:
+      - "3002:3002"
